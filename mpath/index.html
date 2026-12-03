@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mPath Support - mStudio Solutions</title>
-<meta name="description" content="Help and support for mPath, the Finder path bar for Mac by mStudio Solutions.">
+<meta name="description" content="Help and support for mPath, type a path and go straight there, for Mac by mStudio Solutions.">
 <link rel="stylesheet" href="../assets/style.css?v=2026111803">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -12,52 +12,56 @@
 <body>
 <header><div class="wrap"><a class="brand" href="../" aria-label="mStudio Solutions home"><picture><img src="../assets/logo-blue.png" alt="mStudio Solutions" width="200" height="40"></picture></a><nav class="nav" aria-label="Main"><a href="../">Apps</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav></div></header>
 <main class="wrap">
-<div class="hero"><img src="../assets/mpath-icon.png" alt="mPath app icon"><div><h1>mPath</h1><p class="lead" style="margin:4px 0 0">A path bar for your Finder window. Coming soon to the Mac App Store.</p></div></div>
+<div class="hero"><img src="../assets/mpath-icon.png" alt="mPath app icon"><div><h1>mPath</h1><p class="lead" style="margin:4px 0 0">Type a path and go straight there. Coming soon to the Mac App Store.</p></div></div>
 
 <p class="note" style="margin-top:22px">macOS 14 or later</p>
 
 <h2>What it does</h2>
 <ul class="list">
-  <li>Shows a small address bar on top of your Finder window</li>
-  <li>Click the Finder window title, or press <b>⌘G</b>, to type a path</li>
-  <li>Suggestions as you type, Tab to fill in</li>
-  <li>Return to go to a folder, <b>⌘ Return</b> to open a file</li>
+  <li>Adds an <b>mPath</b> button to your Finder toolbar</li>
+  <li>Click it and choose <b>Go to Path…</b>, or press <b>⌃⌥G</b> (Control-Option-G) while Finder is in front</li>
+  <li>A small window opens in the folder you are in. Type a path, with suggestions as you type</li>
+  <li>Return goes to the folder or shows the file, <b>⌘ Return</b> opens the file</li>
   <li>Type <b>*.pdf</b> to select all matching files</li>
-  <li><b>⌘T</b> opens the folder in Terminal</li>
+  <li><b>Copy Path</b> and <b>Open in Terminal</b> from the same button</li>
   <li>No ads and no account</li>
   <li>Free with every feature. <b>Buy me a coffee</b> is an optional tip and unlocks nothing</li>
 </ul>
 
 <h2>How to get started</h2>
 <ol class="list">
-  <li>Get <b>mPath</b> from the Mac App Store.</li>
-  <li>Open mPath from Applications. On the <b>General</b> tab, allow the three permissions: <b>Accessibility</b>, <b>Control Finder</b> and <b>Folder access</b> (choose Macintosh HD).</li>
-  <li>Open a Finder window and click its title, or press <b>⌘G</b>.</li>
+  <li>Get <b>mPath</b> from the Mac App Store and open it from Applications.</li>
+  <li>On the <b>General</b> tab, press <b>Open Settings</b> and turn on <b>mPath</b> under Login Items &amp; Extensions.</li>
+  <li>Press <b>Choose…</b> and choose <b>Macintosh HD</b>, so mPath can suggest paths as you type.</li>
+  <li>In Finder, choose <b>View › Customize Toolbar</b> and drag the <b>mPath</b> button into the toolbar.</li>
 </ol>
 
 <h2>Keys</h2>
 <ul class="list">
+  <li><b>⌃⌥G</b> open Go to Path (while Finder is in front)</li>
   <li><b>↓ / ↑</b> move through suggestions</li>
   <li><b>Tab</b> fill in a suggestion</li>
   <li><b>Return</b> go to the folder or show the file</li>
   <li><b>⌘ Return</b> open the file</li>
   <li><b>⌘↑</b> parent folder, <b>⌘H</b> home folder</li>
   <li><b>⌘T</b> open the folder in Terminal</li>
-  <li><b>Esc</b> close suggestions or leave the bar</li>
+  <li><b>Esc</b> close</li>
 </ul>
 
 <h2 id="faq">Common questions</h2>
 <div class="faq">
-  <h3>Why does mPath need these permissions?</h3>
-  <p>Accessibility lets mPath find the Finder window and place the bar on top of it. Controlling Finder lets mPath open the folder you type. Folder access lets mPath suggest folders and files as you type. Everything stays on your Mac.</p>
-  <h3>Accessibility is on, but mPath says it is not allowed</h3>
-  <p>This can happen if you used the older mPath from this website before. Open <b>System Settings › Privacy &amp; Security › Accessibility</b>, select mPath and remove it with the <b>−</b> button. Then open mPath again and allow Accessibility once more.</p>
-  <h3>Where are the settings?</h3>
-  <p>Open <b>mPath</b> from Applications. The <b>General</b> tab shows the permissions, Always show the path bar and Launch at login. Click <b>Apply</b> to save. The <b>About</b> tab has Buy me a coffee and our contact details.</p>
+  <h3>I can't see the mPath button in Finder</h3>
+  <p>Open mPath from Applications and check the <b>General</b> tab. If it says to turn mPath on, press <b>Open Settings</b> and turn it on. Then in Finder choose <b>View › Customize Toolbar</b> and drag the mPath button in.</p>
+  <h3>⌃⌥G does nothing</h3>
+  <p>The shortcut works while Finder is in front and mPath is running. Turn on <b>Launch at login</b> on the General tab, so mPath is always ready.</p>
+  <h3>Why does mPath want Folder access?</h3>
+  <p>To list folder and file names as you type. mPath only reads names. It never changes your files, and nothing leaves your Mac.</p>
+  <h3>Why does Finder open a new window?</h3>
+  <p>mPath asks Finder to show the folder, and Finder decides where. If you like tabs, turn on <b>Finder › Settings › Open folders in tabs instead of new windows</b>.</p>
   <h3>How do I quit mPath?</h3>
   <p>Open mPath from Applications and click <b>Quit</b>. mPath asks before it quits. Closing the window keeps mPath running.</p>
   <h3>How do I uninstall it?</h3>
-  <p>Drag <b>mPath</b> from Applications to the Trash. mPath quits by itself. Then remove it from <b>Privacy &amp; Security › Accessibility</b> with the <b>−</b> button.</p>
+  <p>Drag <b>mPath</b> from Applications to the Trash. The Finder button goes away with it.</p>
   <h3>Does mPath collect my data?</h3>
   <p>No. See the <a href="privacy/">Privacy Policy</a>.</p>
 </div>
