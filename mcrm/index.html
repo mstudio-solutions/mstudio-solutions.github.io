@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mCRM Support - mStudio Solutions</title>
+<meta name="description" content="mCRM is a simple customer list for your iPhone, by mStudio Solutions. See how it works, common questions and support.">
+<link rel="stylesheet" href="../assets/style.css?v=2026111803">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<style>
+/* mCRM demo animations (this page only). Colours follow the app icon: navy, gold, coral. */
+.demo{background-color:#14324A;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:24px 24px;border-radius:22px;padding:20px;color:#fff;margin:0 0 14px}
+.demo svg{display:block;width:100%;height:auto;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.demo-title{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FFC93C}
+.demo-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.demo-steps li{display:flex;gap:12px;align-items:flex-start;opacity:.45;transition:opacity .3s}
+.demo-steps li.on{opacity:1}
+.demo-steps b{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.12);font-size:14px;transition:background .3s,color .3s}
+.demo-steps li.on b{background:#FFC93C;color:#14324A}
+.demo-steps span{line-height:1.35;padding-top:3px}
+.demo-steps small{display:block;color:#b9cadb;font-size:14px}
+.demo-two{display:flex;gap:24px;align-items:center}
+.demo-two svg{flex:none;width:220px}
+.demo-two .demo-steps{flex:1;margin:0}
+@media (max-width:560px){.demo{padding:16px}.demo-two{flex-direction:column}.demo-two svg{width:200px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../" aria-label="mStudio Solutions home"><picture><img src="../assets/logo-blue.png" alt="mStudio Solutions" width="200" height="40"></picture></a><nav class="nav" aria-label="Main"><a href="../">Apps</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<div class="hero"><img src="../assets/mcrm-icon.png" alt="mCRM app icon"><div><h1>mCRM <span class="badge soon">Coming soon</span></h1><p class="lead" style="margin:4px 0 0">Your customers, always with you.</p></div></div>
+<p>mCRM is a simple customer list for your iPhone. Keep your customers, every call and meeting, files and follow-up reminders in one place. Your data is stored safely in the cloud, so it is there when you need it. mCRM is coming soon to the App Store.</p>
+
+<h2 id="how">How it works</h2>
+<div class="demo">
+<p class="demo-title">From your iPhone to the cloud and back</p>
+<svg id="demoCloud" viewBox="0 0 640 330" role="img" aria-label="Animation: your iPhone signs in, saves customers and files in the mCRM cloud, and everything syncs back to your iPhone.">
+  <g fill="none" stroke="#3D6A8C" stroke-width="2" stroke-dasharray="5 6">
+    <path id="p1" d="M135 150 H205"/>
+    <path id="p2" d="M265 150 H350"/>
+    <path id="p3" d="M432 145 C480 145 490 100 526 104"/>
+    <path id="p4" d="M432 165 C480 165 490 226 528 226"/>
+    <path id="p5" d="M380 182 C380 300 90 320 90 242"/>
+  </g>
+  <text x="235" y="305" fill="#FFC93C" font-size="14" font-weight="700" text-anchor="middle">Sync</text>
+
+  <!-- iPhone -->
+  <text x="90" y="46" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Your iPhone</text>
+  <rect x="45" y="60" width="90" height="180" rx="16" fill="#0E2536" stroke="#5B86A8" stroke-width="2"/>
+  <rect x="75" y="68" width="30" height="6" rx="3" fill="#5B86A8"/>
+  <g fill="#5B86A8"><circle cx="63" cy="96" r="6"/><circle cx="63" cy="122" r="6"/><circle cx="63" cy="148" r="6"/></g>
+  <g fill="#5B86A8" opacity=".6"><rect x="74" y="92" width="44" height="8" rx="4"/><rect x="74" y="118" width="36" height="8" rx="4"/><rect x="74" y="144" width="40" height="8" rx="4"/></g>
+  <g opacity="0"><circle cx="63" cy="174" r="6" fill="#FFC93C"/><rect x="74" y="170" width="42" height="8" rx="4" fill="#FFC93C"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.88;0.9;0.98;1"/></g>
+  <rect x="39" y="54" width="102" height="192" rx="20" fill="none" stroke="#FFC93C" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;1;1;0;0;1;1;0" keyTimes="0;0.01;0.06;0.1;0.86;0.88;0.96;1"/></rect>
+
+  <!-- Secure sign-in -->
+  <circle cx="235" cy="150" r="30" fill="#0E2536" stroke="#5B86A8" stroke-width="2"/>
+  <path d="M235 132 l14 5 v10 c0 9-6 15-14 18 c-8-3-14-9-14-18 v-10 z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M229 149 l4 4 l8-8" fill="none" stroke="#FFC93C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="235" cy="150" r="36" fill="none" stroke="#FFC93C" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.2;0.27;0.3;1"/></circle>
+  <text x="235" y="205" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Secure sign-in</text>
+
+  <!-- mCRM cloud -->
+  <text x="391" y="100" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">mCRM cloud</text>
+  <path d="M352 180 a20 20 0 0 1 2-40 a28 28 0 0 1 52-8 a22 22 0 0 1 24 48 z" fill="#0078D4" stroke="#7FB8EE" stroke-width="2" stroke-linejoin="round"/>
+  <text x="391" y="166" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">API</text>
+  <path d="M352 180 a20 20 0 0 1 2-40 a28 28 0 0 1 52-8 a22 22 0 0 1 24 48 z" fill="none" stroke="#FFC93C" stroke-width="4" stroke-linejoin="round" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0;1;1;0;0" keyTimes="0;0.32;0.34;0.4;0.43;0.5;0.52;0.56;0.6;1"/></path>
+
+  <!-- Database -->
+  <path d="M526 80 v44 a34 10 0 0 0 68 0 v-44" fill="#0E2536" stroke="#5B86A8" stroke-width="2"/>
+  <ellipse cx="560" cy="80" rx="34" ry="10" fill="#0E2536" stroke="#5B86A8" stroke-width="2"/>
+  <path d="M526 102 a34 10 0 0 0 68 0" fill="none" stroke="#5B86A8" stroke-width="2"/>
+  <g opacity="0"><path d="M526 80 v44 a34 10 0 0 0 68 0 v-44" fill="none" stroke="#FFC93C" stroke-width="3"/><ellipse cx="560" cy="80" rx="34" ry="10" fill="none" stroke="#FFC93C" stroke-width="3"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.44;0.46;0.53;0.56;1"/></g>
+  <text x="560" y="156" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Customers &amp; notes</text>
+
+  <!-- Files -->
+  <path d="M530 205 h20 l6 7 h34 v38 h-60 z" fill="#0E2536" stroke="#5B86A8" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M530 205 h20 l6 7 h34 v38 h-60 z" fill="none" stroke="#FF7A59" stroke-width="3" stroke-linejoin="round" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.62;0.64;0.7;0.73;1"/></path>
+  <text x="560" y="274" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Photos &amp; files</text>
+
+  <!-- Moving data -->
+  <circle r="7" fill="#FFC93C" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.06;0.19;1"><mpath xlink:href="#p1"/></animateMotion>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.05;0.06;0.19;0.2;1"/></circle>
+  <circle r="7" fill="#FFC93C" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.25;0.33;1"><mpath xlink:href="#p2"/></animateMotion>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.25;0.33;0.34;1"/></circle>
+  <circle r="7" fill="#FFC93C" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.36;0.45;1"><mpath xlink:href="#p3"/></animateMotion>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.35;0.36;0.45;0.46;1"/></circle>
+  <rect x="-7" y="-8" width="14" height="16" rx="2" fill="#FF7A59" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.53;0.63;1"><mpath xlink:href="#p4"/></animateMotion>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.52;0.53;0.63;0.64;1"/></rect>
+  <circle r="7" fill="#5FD18A" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.74;0.88;1"><mpath xlink:href="#p5"/></animateMotion>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.73;0.74;0.88;0.89;1"/></circle>
+</svg>
+<ol class="demo-steps" id="stepsCloud">
+  <li class="on"><b>1</b><span>Sign in safely with your email<small>No password is kept on your iPhone.</small></span></li>
+  <li><b>2</b><span>Save a customer or a note<small>It is stored in the mCRM cloud at once.</small></span></li>
+  <li><b>3</b><span>Add photos and files<small>Keep quotes, photos and documents with your notes.</small></span></li>
+  <li><b>4</b><span>Everything syncs back to your iPhone<small>Your list opens fast, even before the cloud answers.</small></span></li>
+</ol>
+</div>
+
+<div class="demo">
+<p class="demo-title">A day with mCRM</p>
+<div class="demo-two">
+<svg id="demoDay" viewBox="0 0 240 440" role="img" aria-label="Animation: the mCRM app shows the customer list, adding a new customer, a follow-up reminder and the home page.">
+  <rect x="10" y="10" width="220" height="420" rx="36" fill="#0E2536" stroke="#5B86A8" stroke-width="2"/>
+  <rect x="20" y="20" width="200" height="400" rx="28" fill="#F5F7FA"/>
+
+  <!-- Screen 1: customer list -->
+  <g opacity="1">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.23;0.25;0.98;1"/>
+    <text x="34" y="78" fill="#14324A" font-size="20" font-weight="700">Customers</text>
+    <rect x="34" y="90" width="172" height="26" rx="13" fill="#E6EBF0"/>
+    <text x="48" y="107" fill="#8A97A5" font-size="11">Search</text>
+    <g font-size="13" font-weight="700" fill="#14324A">
+      <circle cx="52" cy="148" r="14" fill="#FF7A59"/><text x="74" y="145">Amy Chan</text>
+      <circle cx="52" cy="200" r="14" fill="#FFC93C"/><text x="74" y="197">Ben Lee</text>
+      <circle cx="52" cy="252" r="14" fill="#5B8DB8"/><text x="74" y="249">Cathy Wong</text>
+      <circle cx="52" cy="304" r="14" fill="#14324A"/><text x="74" y="301">Daniel Ng</text>
+    </g>
+    <g font-size="10" font-weight="700" fill="#fff" text-anchor="middle">
+      <text x="52" y="152">AC</text><text x="52" y="204" fill="#14324A">BL</text><text x="52" y="256">CW</text><text x="52" y="308">DN</text>
+    </g>
+    <g font-size="11" fill="#6B7A89"><text x="74" y="160">ABC Trading</text><text x="74" y="212">Lee &amp; Co.</text><text x="74" y="264">Wong Design</text><text x="74" y="316">Ng Builders</text></g>
+    <circle cx="198" cy="148" r="4" fill="#0078D4"/><circle cx="198" cy="200" r="4" fill="#1F8A43"/><circle cx="198" cy="252" r="4" fill="#9AA5B1"/><circle cx="198" cy="304" r="4" fill="#0078D4"/>
+    <g stroke="#E1E6EB"><path d="M74 174 H206M74 226 H206M74 278 H206"/></g>
+    <circle cx="186" cy="380" r="20" fill="#14324A"/>
+    <path d="M186 371 v18 M177 380 h18" stroke="#FFC93C" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="186" cy="380" r="20" fill="none" stroke="#FF7A59" stroke-width="3" opacity="0">
+      <animate attributeName="r" dur="16s" repeatCount="indefinite" values="20;20;34;34" keyTimes="0;0.18;0.23;1"/>
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.18;0.185;0.23;1"/></circle>
+  </g>
+
+  <!-- Screen 2: new customer -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.23;0.25;0.48;0.5;1"/>
+    <text x="34" y="72" fill="#14324A" font-size="17" font-weight="700">New Customer</text>
+    <g fill="#fff" stroke="#E1E6EB"><rect x="34" y="84" width="172" height="40" rx="10"/><rect x="34" y="132" width="172" height="40" rx="10"/><rect x="34" y="180" width="172" height="40" rx="10"/><rect x="34" y="228" width="172" height="40" rx="10"/></g>
+    <g font-size="10" fill="#6B7A89"><text x="46" y="99">Name</text><text x="46" y="147">Company</text><text x="46" y="195">Mobile</text><text x="46" y="243">Email</text><text x="34" y="292">Status</text></g>
+    <g font-size="13" fill="#14324A">
+      <text x="46" y="116" opacity="0">David Ho<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.27;0.28;1"/></text>
+      <text x="46" y="164" opacity="0">Ho Logistics<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.3;0.31;1"/></text>
+      <text x="46" y="212" opacity="0">0412 345 678<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.33;0.34;1"/></text>
+      <text x="46" y="260" opacity="0">david@example.com<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.36;0.37;1"/></text>
+    </g>
+    <rect x="34" y="300" width="48" height="24" rx="12" fill="#14324A"/><text x="58" y="316" fill="#fff" font-size="11" text-anchor="middle">Lead</text>
+    <rect x="88" y="300" width="56" height="24" rx="12" fill="#E6EBF0"/><text x="116" y="316" fill="#14324A" font-size="11" text-anchor="middle">Active</text>
+    <rect x="150" y="300" width="48" height="24" rx="12" fill="#E6EBF0"/><text x="174" y="316" fill="#14324A" font-size="11" text-anchor="middle">Won</text>
+    <rect x="34" y="362" width="172" height="38" rx="19" fill="#FFC93C"/>
+    <text x="120" y="386" fill="#14324A" font-size="14" font-weight="700" text-anchor="middle">Save</text>
+    <rect x="34" y="362" width="172" height="38" rx="19" fill="none" stroke="#FF7A59" stroke-width="3" opacity="0">
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.43;0.435;0.47;1"/></rect>
+  </g>
+
+  <!-- Screen 3: customer and follow-up -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.48;0.5;0.73;0.75;1"/>
+    <circle cx="120" cy="84" r="26" fill="#5B8DB8"/>
+    <text x="120" y="90" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">DH</text>
+    <text x="120" y="132" fill="#14324A" font-size="16" font-weight="700" text-anchor="middle">David Ho</text>
+    <text x="120" y="149" fill="#6B7A89" font-size="11" text-anchor="middle">Ho Logistics</text>
+    <rect x="100" y="158" width="40" height="18" rx="9" fill="#E6F0FF"/><text x="120" y="171" fill="#0078D4" font-size="10" text-anchor="middle">Lead</text>
+    <g fill="#14324A"><circle cx="72" cy="204" r="17"/><circle cx="120" cy="204" r="17"/><circle cx="168" cy="204" r="17"/></g>
+    <g fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M66 197 c0 8 5 13 13 13 l2-4 l-4-3 l-2 2 c-2-1-4-3-5-5 l2-2 l-3-4 z"/>
+      <rect x="112" y="197" width="16" height="12" rx="3"/><path d="M116 209 l-2 4 l5-4"/>
+      <rect x="160" y="198" width="16" height="12" rx="2"/><path d="M160 199 l8 6 l8-6"/>
+    </g>
+    <g font-size="9" fill="#6B7A89" text-anchor="middle"><text x="72" y="234">Call</text><text x="120" y="234">Message</text><text x="168" y="234">Email</text></g>
+    <text x="34" y="264" fill="#14324A" font-size="12" font-weight="700">Follow-up</text>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.53;0.54;1"/>
+      <rect x="34" y="274" width="172" height="48" rx="10" fill="#fff" stroke="#E1E6EB"/>
+      <circle cx="48" cy="292" r="4" fill="#0078D4"/>
+      <text x="58" y="296" fill="#14324A" font-size="11" font-weight="700">Call · Today</text>
+      <text x="58" y="312" fill="#6B7A89" font-size="10">Talked about prices.</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.58;0.59;1"/>
+      <rect x="34" y="330" width="172" height="48" rx="10" fill="#FFF1EC" stroke="#FF7A59"/>
+      <text x="46" y="352" fill="#C24A2C" font-size="11" font-weight="700">Follow up · Tomorrow</text>
+      <text x="46" y="368" fill="#6B7A89" font-size="10">Send the quote.</text>
+      <circle cx="190" cy="354" r="8" fill="#fff" stroke="#FF7A59" stroke-width="2"/>
+      <g opacity="0"><circle cx="190" cy="354" r="8" fill="#FF7A59"/><path d="M186 354 l3 3 l5-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.67;0.68;1"/></g>
+    </g>
+  </g>
+
+  <!-- Screen 4: home page -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.73;0.75;0.98;1"/>
+    <text x="34" y="78" fill="#14324A" font-size="20" font-weight="700">Home</text>
+    <g fill="#fff" stroke="#E1E6EB"><rect x="34" y="92" width="82" height="64" rx="12"/><rect x="124" y="92" width="82" height="64" rx="12"/></g>
+    <g font-size="9" fill="#6B7A89"><text x="44" y="110">New this month</text><text x="134" y="110">Follow-ups due</text></g>
+    <text x="44" y="142" fill="#14324A" font-size="24" font-weight="700">12</text>
+    <text x="134" y="142" fill="#FF7A59" font-size="24" font-weight="700">3</text>
+    <text x="34" y="186" fill="#14324A" font-size="11" font-weight="700">Customers by month</text>
+    <g fill="#14324A">
+      <rect x="40" y="320" width="18" height="0"><animate attributeName="height" dur="16s" repeatCount="indefinite" values="0;0;40;40" keyTimes="0;0.76;0.8;1"/><animate attributeName="y" dur="16s" repeatCount="indefinite" values="320;320;280;280" keyTimes="0;0.76;0.8;1"/></rect>
+      <rect x="68" y="320" width="18" height="0"><animate attributeName="height" dur="16s" repeatCount="indefinite" values="0;0;62;62" keyTimes="0;0.77;0.81;1"/><animate attributeName="y" dur="16s" repeatCount="indefinite" values="320;320;258;258" keyTimes="0;0.77;0.81;1"/></rect>
+      <rect x="96" y="320" width="18" height="0"><animate attributeName="height" dur="16s" repeatCount="indefinite" values="0;0;54;54" keyTimes="0;0.78;0.82;1"/><animate attributeName="y" dur="16s" repeatCount="indefinite" values="320;320;266;266" keyTimes="0;0.78;0.82;1"/></rect>
+      <rect x="124" y="320" width="18" height="0"><animate attributeName="height" dur="16s" repeatCount="indefinite" values="0;0;80;80" keyTimes="0;0.79;0.83;1"/><animate attributeName="y" dur="16s" repeatCount="indefinite" values="320;320;240;240" keyTimes="0;0.79;0.83;1"/></rect>
+      <rect x="152" y="320" width="18" height="0"><animate attributeName="height" dur="16s" repeatCount="indefinite" values="0;0;96;96" keyTimes="0;0.8;0.84;1"/><animate attributeName="y" dur="16s" repeatCount="indefinite" values="320;320;224;224" keyTimes="0;0.8;0.84;1"/></rect>
+    </g>
+    <rect x="180" y="320" width="18" height="0" fill="#FFC93C"><animate attributeName="height" dur="16s" repeatCount="indefinite" values="0;0;118;118" keyTimes="0;0.81;0.85;1"/><animate attributeName="y" dur="16s" repeatCount="indefinite" values="320;320;202;202" keyTimes="0;0.81;0.85;1"/></rect>
+    <path d="M34 320 H206" stroke="#C9D2DB"/>
+    <g font-size="9" fill="#6B7A89" text-anchor="middle"><text x="49" y="334">Jul</text><text x="77" y="334">Aug</text><text x="105" y="334">Sep</text><text x="133" y="334">Oct</text><text x="161" y="334">Nov</text><text x="189" y="334">Dec</text></g>
+    <rect x="34" y="352" width="172" height="40" rx="10" fill="#fff" stroke="#E1E6EB"/>
+    <circle cx="48" cy="372" r="4" fill="#FF7A59"/>
+    <text x="58" y="376" fill="#14324A" font-size="11" font-weight="700">Call Amy Chan today</text>
+  </g>
+
+  <rect x="95" y="30" width="50" height="14" rx="7" fill="#0E2536"/>
+</svg>
+<ol class="demo-steps" id="stepsDay">
+  <li class="on"><b>1</b><span>Find any customer fast<small>Search by name, company, phone or tag.</small></span></li>
+  <li><b>2</b><span>Add a customer in seconds<small>Type it in, or pick people from your iPhone Contacts.</small></span></li>
+  <li><b>3</b><span>Never miss a follow-up<small>Log calls and meetings, and set a reminder.</small></span></li>
+  <li><b>4</b><span>See what needs attention<small>Your home page shows new customers and follow-ups due.</small></span></li>
+</ol>
+</div>
+</div>
+
+<h2>What it does</h2>
+<ul class="list">
+  <li>Keep your customers with phone, email, address, company and notes</li>
+  <li>Log every call, meeting and email, and set follow-up reminders</li>
+  <li>Add photos and files to a follow-up record</li>
+  <li>Sort customers with status and tags</li>
+  <li>Add customers from your iPhone Contacts</li>
+  <li>Your data is stored safely on Microsoft Azure</li>
+  <li>Light and dark mode</li>
+</ul>
+
+<h2 id="faq">Common questions</h2>
+<div class="faq">
+  <h3>When can I get mCRM?</h3>
+  <p>Soon. mCRM is still being built. When it is ready, the App Store link will be on this page.</p>
+  <h3>Is mCRM free?</h3>
+  <p>mCRM will have a free trial, then a monthly subscription through the App Store. The App Store shows the price in your currency.</p>
+  <h3>Where is my data stored?</h3>
+  <p>Your data is stored securely on Microsoft Azure, in Hong Kong (East Asia). A copy is kept on your iPhone so your list opens fast. It cannot be read while your iPhone is locked.</p>
+  <h3>Can other people see my customers?</h3>
+  <p>No. Other users cannot see your customers unless you share a workspace with them.</p>
+  <h3>Will mCRM change or delete my iPhone Contacts?</h3>
+  <p>No. When you add people from your iPhone Contacts, mCRM copies them. It never deletes your iPhone Contacts.</p>
+  <h3>How do I delete my account?</h3>
+  <p>In mCRM, go to <b>Settings → Delete Account</b>. Your account, your customers and your sign-in details are deleted. For your safety, mCRM asks you to sign in again first.</p>
+  <h3>How is my privacy protected?</h3>
+  <p>See the <a href="privacy/">Privacy Policy</a>.</p>
+</div>
+
+<h2 id="contact">Contact support</h2>
+<div class="card">
+  <p>Found a problem or have an idea? Email us. If you can, tell us your iPhone model and iOS version.</p>
+  <p class="note">Before you email, check the <a href="#faq">common questions</a> above. The answer may be there.</p>
+  <p class="mail" style="margin:0"><a href="mailto:info@mstudiosolutions.com?subject=mCRM%20support">info@mstudiosolutions.com</a></p>
+</div>
+</main>
+<footer><div class="wrap">© 2025–2026 mStudio Solutions · <a href="mailto:info@mstudiosolutions.com">info@mstudiosolutions.com</a></div></footer>
+<script>
+// Keep the step list in time with each animation. Pause animations that are off screen,
+// and show a still picture when the visitor prefers less motion.
+(function(){
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [['demoCloud','stepsCloud',12,[0,0.25,0.5,0.72],0.93],['demoDay','stepsDay',16,[0,0.25,0.5,0.75],0.9]].forEach(function(d){
+    var svg=document.getElementById(d[0]), items=document.getElementById(d[1]).children;
+    if(!svg.pauseAnimations) return;
+    if(still){ svg.pauseAnimations(); svg.setCurrentTime(d[2]*d[4]); for(var k=0;k<items.length;k++) items[k].classList.add('on'); return; }
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(e){ e[0].isIntersecting ? svg.unpauseAnimations() : svg.pauseAnimations(); }).observe(svg); }
+    setInterval(function(){
+      var t=(svg.getCurrentTime()%d[2])/d[2], i=0;
+      for(var k=0;k<d[3].length;k++) if(t>=d[3][k]) i=k;
+      for(k=0;k<items.length;k++) items[k].classList.toggle('on',k===i);
+    },200);
+  });
+})();
+</script>
+</body></html>
