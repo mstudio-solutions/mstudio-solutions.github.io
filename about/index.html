@@ -8,6 +8,14 @@
 <link rel="stylesheet" href="../assets/style.css?v=2026120401">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
+<style>
+.timeline li{align-items:flex-start}.timeline .pic{margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:inherit;background:var(--bg)}
+.chip:hover{border-color:var(--az,#0078D4)}
+.chip img{width:30px;height:30px;border-radius:8px}
+.chip span{padding:0;background:none;display:flex;flex-direction:column;line-height:1.2}.chip b{font-size:14px}.chip small{font-size:12px;color:var(--muted)}
+</style>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="../" aria-label="mStudio Solutions home"><picture><img src="../assets/logo-blue.png" alt="mStudio Solutions" width="200" height="40"></picture></a><nav class="nav" aria-label="Main"><a href="../">Apps</a><a href="./" aria-current="page">About</a><a href="../contact/">Contact</a></nav></div></header>
@@ -44,10 +52,9 @@
 
 <h2>Our story</h2>
 <ol class="timeline">
-  <li><span class="pic"><img src="../assets/iac-bicep-icon.png" alt="IaC Generator for Bicep icon"></span><div class="card"><span class="year">2025</span><h3>mStudio Solutions starts</h3><p>Our first app: IaC Generator for Bicep, a free web tool.</p></div></li>
-  <li><span class="pic"><img src="../assets/cloud-migration-icon.svg" alt="Cloud migration icon"></span><div class="card"><span class="year">2025</span><h3><a class="card-link" href="../cloud-migration/">Cloud migration service</a></h3><p>We help businesses move their websites and servers to Microsoft Azure.</p></div></li>
-  <li><span class="pic"><img src="../assets/mcurrency-icon.png" alt="mCurrency icon"></span><div class="card"><span class="year">2026</span><h3>First app on the App Store</h3><p>mCurrency, a simple currency converter for iPhone.</p></div></li>
-  <li><span class="pic"><svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 47.5h26a10 10 0 0 0 1-19.9A14 14 0 0 0 20.3 25.5A11 11 0 0 0 20 47.5z" fill="#e5f0ff" stroke="#0078D4" stroke-width="3.5" stroke-linejoin="round"/><path d="M33 42V31m-5 5l5-5 5 5" fill="none" stroke="#0078D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><span class="year">Next</span><h3>More apps on the cloud</h3><p>New apps that run on the cloud, secure and easy to use.</p></div></li>
+  <li><span class="pic"><img src="../assets/iac-bicep-icon.png" alt="IaC Generator for Bicep icon"></span><div class="card"><span class="year">2025</span><h3>mStudio Solutions starts</h3><p>Our first app, a free web tool, and our cloud service.</p><div class="chips"><a class="chip" href="../iac-bicep-generator/"><img src="../assets/iac-bicep-icon.png" alt=""><span><b>IaC Generator for Bicep</b><small>Web tool</small></span></a><a class="chip" href="../cloud-migration/"><img src="../assets/cloud-migration-icon.svg" alt=""><span><b>Cloud migration</b><small>Service</small></span></a></div></div></li>
+  <li><span class="pic"><img src="../assets/mcurrency-icon.png" alt="mCurrency icon"></span><div class="card"><span class="year">2026 Q4</span><h3>Our apps on the App Store and Microsoft Store</h3><p>Our first apps for iPhone, Mac and Windows.</p><div class="chips"><a class="chip" href="../mcurrency/"><img src="../assets/mcurrency-icon.png" alt=""><span><b>mCurrency</b><small>iPhone</small></span></a><a class="chip" href="../mpractice/"><img src="../assets/mpractice-icon.png" alt=""><span><b>mPractice Citizenship Test</b><small>iPhone</small></span></a><a class="chip" href="../mtranslate/"><img src="../assets/mtranslate-icon.png" alt=""><span><b>mTranslate</b><small>Mac</small></span></a><a class="chip" href="../mmarkdown-windows/"><img src="../assets/mmarkdown-icon.png" alt=""><span><b>mMarkdown for Windows</b><small>Windows</small></span></a></div></div></li>
+  <li><span class="pic"><svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 47.5h26a10 10 0 0 0 1-19.9A14 14 0 0 0 20.3 25.5A11 11 0 0 0 20 47.5z" fill="#e5f0ff" stroke="#0078D4" stroke-width="3.5" stroke-linejoin="round"/><path d="M33 42V31m-5 5l5-5 5 5" fill="none" stroke="#0078D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><span class="year">Next</span><h3>More apps on the cloud</h3><p>Coming soon.</p><div class="chips"><a class="chip" href="../mcrm/"><img src="../assets/mcrm-icon.png" alt=""><span><b>mCRM</b><small>iPhone</small></span></a><a class="chip" href="../mmarkdown/"><img src="../assets/mmarkdown-icon.png" alt=""><span><b>mMarkdown</b><small>Mac</small></span></a></div></div></li>
 </ol>
 
 <h2>What we make</h2>
