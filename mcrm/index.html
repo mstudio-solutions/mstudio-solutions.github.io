@@ -35,7 +35,10 @@
 <h2 id="how">How it works</h2>
 <div class="demo">
 <p class="demo-title">From your iPhone to the cloud and back</p>
-<svg id="demoCloud" viewBox="0 0 640 330" role="img" aria-label="Animation: your iPhone signs in, saves customers and files in the mCRM cloud, and everything syncs back to your iPhone.">
+<svg id="demoCloud" viewBox="0 0 640 330" role="img" aria-label="Animation: your iPhone signs in, saves customers in Azure SQL Database and files in Azure Blob Storage on Microsoft Azure, and everything syncs back to your iPhone.">
+  <!-- Microsoft Azure area (our own drawing, no logos) -->
+  <rect x="334" y="60" width="298" height="246" rx="18" fill="rgba(0,120,212,.10)" stroke="#2F8BE0" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="350" y="82" fill="#7FB8EE" font-size="12.5" font-weight="700" letter-spacing=".06em">MICROSOFT AZURE</text>
   <g fill="none" stroke="#3D6A8C" stroke-width="2" stroke-dasharray="5 6">
     <path id="p1" d="M135 150 H205"/>
     <path id="p2" d="M265 150 H350"/>
@@ -65,25 +68,28 @@
   <text x="235" y="205" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Secure sign-in</text>
 
   <!-- mCRM cloud -->
-  <text x="391" y="100" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">mCRM cloud</text>
+  <text x="391" y="108" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">mCRM cloud</text>
   <path d="M352 180 a20 20 0 0 1 2-40 a28 28 0 0 1 52-8 a22 22 0 0 1 24 48 z" fill="#0078D4" stroke="#7FB8EE" stroke-width="2" stroke-linejoin="round"/>
   <text x="391" y="166" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">API</text>
   <path d="M352 180 a20 20 0 0 1 2-40 a28 28 0 0 1 52-8 a22 22 0 0 1 24 48 z" fill="none" stroke="#FFC93C" stroke-width="4" stroke-linejoin="round" opacity="0">
     <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0;1;1;0;0" keyTimes="0;0.32;0.34;0.4;0.43;0.5;0.52;0.56;0.6;1"/></path>
 
-  <!-- Database -->
-  <path d="M526 80 v44 a34 10 0 0 0 68 0 v-44" fill="#0E2536" stroke="#5B86A8" stroke-width="2"/>
-  <ellipse cx="560" cy="80" rx="34" ry="10" fill="#0E2536" stroke="#5B86A8" stroke-width="2"/>
-  <path d="M526 102 a34 10 0 0 0 68 0" fill="none" stroke="#5B86A8" stroke-width="2"/>
+  <!-- Database: Azure SQL Database -->
+  <path d="M526 80 v44 a34 10 0 0 0 68 0 v-44" fill="#0078D4" stroke="#7FB8EE" stroke-width="2"/>
+  <ellipse cx="560" cy="80" rx="34" ry="10" fill="#3A9BEA" stroke="#7FB8EE" stroke-width="2"/>
+  <text x="560" y="116" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">SQL</text>
   <g opacity="0"><path d="M526 80 v44 a34 10 0 0 0 68 0 v-44" fill="none" stroke="#FFC93C" stroke-width="3"/><ellipse cx="560" cy="80" rx="34" ry="10" fill="none" stroke="#FFC93C" stroke-width="3"/>
     <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.44;0.46;0.53;0.56;1"/></g>
   <text x="560" y="156" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Customers &amp; notes</text>
+  <text x="560" y="174" fill="#7FB8EE" font-size="12.5" font-weight="600" text-anchor="middle">Azure SQL Database</text>
 
-  <!-- Files -->
-  <path d="M530 205 h20 l6 7 h34 v38 h-60 z" fill="#0E2536" stroke="#5B86A8" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M530 205 h20 l6 7 h34 v38 h-60 z" fill="none" stroke="#FF7A59" stroke-width="3" stroke-linejoin="round" opacity="0">
-    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.62;0.64;0.7;0.73;1"/></path>
+  <!-- Files: Azure Blob Storage -->
+  <rect x="528" y="204" width="64" height="46" rx="6" fill="#0E2536" stroke="#7FB8EE" stroke-width="2"/>
+  <rect x="536" y="211" width="48" height="9" rx="2" fill="#0078D4"/><rect x="536" y="223" width="48" height="9" rx="2" fill="#3A9BEA"/><rect x="536" y="235" width="48" height="9" rx="2" fill="#5FD18A"/>
+  <rect x="528" y="204" width="64" height="46" rx="6" fill="none" stroke="#FF7A59" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.62;0.64;0.7;0.73;1"/></rect>
   <text x="560" y="274" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Photos &amp; files</text>
+  <text x="560" y="292" fill="#7FB8EE" font-size="12.5" font-weight="600" text-anchor="middle">Azure Blob Storage</text>
 
   <!-- Moving data -->
   <circle r="7" fill="#FFC93C" opacity="0">
