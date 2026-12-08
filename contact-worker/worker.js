@@ -38,8 +38,6 @@ const TOPICS = {
   "mpath": "mPath",
   "clean-microsoft-teams-accounts": "Clean Microsoft Teams Accounts",
   "iac-bicep-generator": "IaC Generator for Bicep",
-  "budgetbites": "Budget Bites",
-  "budgetbiteshk": "Budget Bites",
   "cloud-migration": "Cloud migration",
   "other": "Other",
 };
