@@ -8,6 +8,14 @@
 <link rel="stylesheet" href="../assets/style.css?v=2026120401">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
+<style>
+.icon-states{display:flex;gap:14px;margin:6px 0 12px;flex-wrap:wrap}
+.icon-states figure{flex:1 1 200px;margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;text-align:center}
+.icon-states img{width:96px;height:96px;display:block;margin:0 auto 10px;border-radius:22px}
+.icon-states b{display:block;font-size:17px}
+.icon-states span{display:block;color:var(--muted);font-size:15px;line-height:1.4}
+.icon-states .bad{border-color:#EF4444}
+</style>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="../" aria-label="mStudio Solutions home"><picture><img src="../assets/logo-blue.png" alt="mStudio Solutions" width="200" height="40"></picture></a><nav class="nav" aria-label="Main"><a href="../">Apps</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav></div></header>
@@ -50,6 +58,10 @@
   <h3>A backup didn't run. Why?</h3>
   <p>mBMarks only runs while Chrome is open. If Chrome was closed, it backs up as soon as Chrome starts.</p>
   <h3>The icon is red. What should I do?</h3>
+  <div class="icon-states">
+    <figure><img src="../assets/mbmarks-icon-ok.png" alt="mBMarks icon with a yellow bookmark and a smile"><b>All good</b><span>Backups are working.</span></figure>
+    <figure class="bad"><img src="../assets/mbmarks-icon-error.png" alt="mBMarks icon with a red bookmark and a sad face"><b>Needs a look</b><span>Open mBMarks to see why.</span></figure>
+  </div>
   <p>Open mBMarks to see what went wrong. Most of the time, signing in again or checking your internet fixes it.</p>
   <h3>I deleted a backup file in Google Drive.</h3>
   <p>That's fine. It's gone from mBMarks too.</p>
